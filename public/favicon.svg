@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <title>臼と杵</title>
+ <rect width="64" height="64" rx="16" fill="#ed3628"/>
+ <path fill="#fff59b" d="M5 22l10 5-2 3zM42 10l3-8 4 3z"/>
+ <g stroke="#421919" stroke-width="3.4" stroke-linejoin="round">
+  <path fill="#f59028" d="M9 38h46l-4 11 2 8Q32 63 11 57l2-8z"/>
+  <path fill="#c45619" stroke="none" d="M39 43l10 1-2 6 2 6-12 2z"/>
+  <path d="M14 49q18 4 36 0" fill="none"/>
+  <ellipse cx="32" cy="38" rx="23" ry="7" fill="#ffcb59"/>
+  <path fill="#fffdf2" d="M15 39Q16 28 30 28Q46 27 49 39Q32 45 15 39Z"/>
+  <g transform="rotate(-32 29 17)">
+   <rect x="29" y="13" width="34" height="8" rx="3" fill="#ffbd43"/>
+   <rect x="19" y="3" width="19" height="30" rx="5" fill="#ffb334"/>
+   <path fill="#ffe997" stroke-width="2.4" d="M20 27c0-5 17-5 17 0s-17 5-17 0Z"/>
+   <path stroke="#fff3a8" stroke-linecap="round" d="M24 9v9"/>
+  </g>
+ </g>
+</svg>

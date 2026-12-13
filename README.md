@@ -124,3 +124,14 @@ Claude Code版との実力比較のために、2026-12-13 に Muse のサイド�
    既存の最大番号の次を使うこと。Claude Code版の餅つきフォルダとは別にすること）
 2. `index.html` をブラウザで開けばそのまま動く（ビルド不要）
 3. 続きの開発は従来どおり Mac mini の Claude Code で
+
+## ファビコンとSNS共有画像
+
+- `public/favicon.svg` は臼と杵のイラスト、`public/ogp.png` は1200×630の共有画像。開発時はルートの同名リンクで参照する。
+- 再生成は macOS（ヒラギノ角ゴシック）、Google Chrome、Node.js で `npm ci` → `npm run ogp`。タイトルデモを固定時刻・固定乱数で撮影する。フォントや描画環境で見え方が変わる場合がある。
+- `npm run build` で HTML と両画像を `dist/mochitsuki/` にコピーする。公開先の想定は https://game.chozo.net/mochitsuki/ 。変更時は index.html の共有タグと tools/ogp/make-ogp.mjs のURLを更新して再生成する。
+
+## Cloudflare Workers への公開
+
+Node.js 24 で `npm ci`、`npm run build`、`npx wrangler deploy --dry-run` の順に確認し、認証済みの環境で `npm run deploy` を実行する。Worker `mochitsuki` は https://game.chozo.net/mochitsuki/ 以下と末尾スラッシュなしのパスを担当する。
+
