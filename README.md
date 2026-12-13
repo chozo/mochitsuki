@@ -135,3 +135,8 @@ Claude Code版との実力比較のために、2026-12-13 に Muse のサイド�
 
 Node.js 24 で `npm ci`、`npm run build`、`npx wrangler deploy --dry-run` の順に確認し、認証済みの環境で `npm run deploy` を実行する。Worker `mochitsuki` は https://game.chozo.net/mochitsuki/ 以下と末尾スラッシュなしのパスを担当する。
 
+## 縦型告知動画
+
+Google Chrome と Node.js 24 の環境で `npm ci` の後、`PROMO_EVERY=15 npm run promo` で構成を確認し、`npm run promo` で本編を出力する。音だけの再調整には本編の撮影データを残したまま `PROMO_ENCODE_ONLY=1 npm run promo` を使う。
+
+台本は `tools/promo/scenario.js`。撮影時のみ `.promo/` にゲームのコピーを作り、時計と入力を制御し、字幕と重なる表示やランク名を隠す。ゲーム内の効果音を再合成し、`make-bgm.mjs` で作るBPM 150の楽曲（アップテンポだが高音を控えた落ち着いた音域）を重ねる。外部音源は使用しない。動画、表紙、確認用画像は `../video/mochitsuki-promo*` に出力し、公開用ビルドには含めない。
