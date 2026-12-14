@@ -140,3 +140,11 @@ Node.js 24 で `npm ci`、`npm run build`、`npx wrangler deploy --dry-run` の�
 Google Chrome と Node.js 24 の環境で `npm ci` の後、`PROMO_EVERY=15 npm run promo` で構成を確認し、`npm run promo` で本編を出力する。音だけの再調整には本編の撮影データを残したまま `PROMO_ENCODE_ONLY=1 npm run promo` を使う。
 
 台本は `tools/promo/scenario.js`。撮影時のみ `.promo/` にゲームのコピーを作り、時計と入力を制御し、字幕と重なる表示やランク名を隠す。ゲーム内の効果音を再合成し、`make-bgm.mjs` で作るBPM 150の楽曲（アップテンポだが高音を控えた落ち着いた音域）を重ねる。外部音源は使用しない。動画、表紙、確認用画像は `../video/mochitsuki-promo*` に出力し、公開用ビルドには含めない。
+
+## ライセンス
+
+[MIT License](./LICENSE)（Copyright (c) 2026 chozo）です。改変・再配布・商用利用ができます。利用するときは、著作権表示とライセンス文を残してください。
+
+three.js（MIT License、Copyright 2010-2026 three.js authors）を `index.html` に同梱しています。グラフィックはコードで描画し、効果音・告知動画の BGM は WebAudio などで一から合成しています。外部の画像・フォント・音声ファイルは使っていません。
+
+「餅つき、合いの手」「chozo」の名前やロゴを、作者が関わっているように見える形で使わないでください。

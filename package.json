@@ -1,5 +1,6 @@
 {
   "private": true,
+  "license": "MIT",
   "scripts": {
     "ogp": "node tools/ogp/make-ogp.mjs",
     "build": "node tools/build-dist.mjs",
